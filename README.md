@@ -9,4 +9,4 @@ A Python project that visualizes the Danish municipalities (kommunes) that I hav
 
 ## Generated Output
 
-![Denmark Communes Visited](images/denmark_kommunes_visited.png)
+![Denmark Kommunes Visited](images/denmark_kommunes_visited.png)
