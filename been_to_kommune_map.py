@@ -1,4 +1,4 @@
-"""Render a map of Danish kommunes Erdem has been to."""
+"""Render a map of Danish kommunes Erdem & Muge have been to."""
 import pandas as pd
 import geopandas as gpd
 import matplotlib.pyplot as plt
@@ -89,6 +89,7 @@ TOWN_TO_KOMMUNE = {
     'Amager': 'Copenhagen',
     'Farsoe': 'Vesthimmerland',
     'Uldum': 'Hedensted',
+    'Vissenbjerg': 'Assens',
 }
 
 # Kommunes that are on Zealand (Region Sjælland + Region
@@ -236,8 +237,8 @@ for _, row in gdf_proj.iterrows():
 
 ax.set_axis_off()
 
-fig.text(0.06, 0.955, "Danish kommunes I've been to",
-         ha='left', va='top', fontsize=26, fontweight='bold')
+fig.text(0.06, 0.955, "Danish kommunes we have been to",
+         ha='left', va='top', fontsize=22, fontweight='bold')
 fig.text(0.06, 0.918, f"{VISITED_COUNT} / {TOTAL_KOMMUNES} kommunes  -  {pct:.0f}%",
          ha='left', va='top', fontsize=15, color='#d7263d',
          fontweight='bold')
