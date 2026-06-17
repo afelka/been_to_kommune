@@ -258,7 +258,7 @@ _ta_red = TextArea('"Visited"',
                    textprops=dict(color='#d7263d', fontweight='bold',
                                   **_foot_props))
 _ta_rest = TextArea(
-    ' means I stopped in the kommune \u2014 for a museum or attraction, '
+    ' means we stopped in the kommune \u2014 for a museum or attraction, '
     'a meal at a restaurant, or an overnight stay. Passing through by car '
     'or train doesn\u2019t count.',
     textprops=dict(color='#666666', **_foot_props))
